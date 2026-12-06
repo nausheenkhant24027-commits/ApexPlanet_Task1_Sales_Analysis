@@ -1,0 +1,21 @@
+DATA DICTIONARY – SALES ANALYTICS
+
+1. Order ID
+   Description: Unique identification number for each order.
+   Data Type: Integer
+
+2. Product
+   Description: Name of the product purchased.
+   Data Type: Text
+
+3. Quantity
+   Description: Number of units purchased.
+   Data Type: Integer
+
+4. Sales
+   Description: Total sales amount for the order.
+   Data Type: Numeric
+
+5. Profit
+   Description: Profit earned from the order.
+   Data Type: Numeric

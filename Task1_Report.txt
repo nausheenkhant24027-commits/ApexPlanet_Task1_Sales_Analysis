@@ -1,0 +1,35 @@
+APEXPLANET INTERNSHIP – TASK 1
+DATA IMMERSION AND WRANGLING
+
+1. Objective
+To understand, inspect, assess and clean the Sales Analytics dataset.
+
+2. Dataset Information
+Dataset: Sales Analytics
+Columns: Order ID, Product, Quantity, Sales, Profit
+
+3. Tools Used
+Python
+Pandas
+Visual Studio Code
+
+4. Data Quality Assessment
+Checked for:
+- Missing values
+- Duplicate records
+- Incorrect data types
+- Negative numerical values
+- Dataset summary and product values
+
+5. Data Cleaning
+- Removed duplicate rows.
+- Removed extra spaces from column names.
+- Removed extra spaces from text values.
+- Converted Quantity, Sales and Profit into numeric format.
+- Saved the cleaned dataset.
+
+6. Output
+Cleaned dataset: cleaned_sales.csv
+
+7. Conclusion
+The dataset was inspected and basic cleaning operations were performed using Python and Pandas.
